@@ -1,9 +1,53 @@
-This is the Catalog part of Mapseries application. Users can retrieve map metadata templates based on selected series.
+# Cataloging application
+This is the Catalog part of Mapseries application.
+
+What does this page consist of?
+* Basic description
+* Description and documentation of source code
+
+## Basic usage description
+Users can retrieve map metadata templates based on selected series.
 
 Users can filter templates of series by Regions (currently only Europe or World), by grids and by series. 
 
-<details>
-<summary>How do I dropdown?</summary>
-<br>
-This is how you dropdown.
-</details>
+## Source code description, documentation and implementation
+Cataloging application uses coffeescript and javascript for programming, html and less css preprocessor and gulp for application building.
+The source code hierarchy is as follows:
+```
+src
+│   index.html 
+│
+└───css
+│    │   autocomplete.less
+│    │   combobox.less
+│    │   main.less
+│    │   menu.less
+│    │   menuitem.less
+│    │   panel.less
+│    │   template-dialog.less
+│   
+└───js
+│   │   autocomplete.js
+│   │   clipboard.coffee
+│   │   ebus.coffee
+│   │   languages.coffee
+│   │   layout.coffee
+│   │   loader.coffee
+│   │   loading.coffee
+│   │   main.coffee
+│   │   search.coffee
+│   │   texts.js
+│   │ 
+│   └───closure
+│   │   │   latlng.js
+│   │   │  
+│   │   └───template
+│   │       │ combobox.js
+│   │       │ template.js
+│   │       │ valueitem.js   
+│   │
+│   └───model
+│   │   │   grid.coffee
+│   │   │   series.coffee
+```
+
