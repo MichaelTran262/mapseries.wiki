@@ -1,0 +1,1 @@
+This is a page about the source files used in Catalog application.
