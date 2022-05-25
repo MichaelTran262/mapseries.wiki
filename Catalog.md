@@ -51,3 +51,16 @@ src
 │   │   │   series.coffee
 ```
 
+### index.html
+Here lies the html template/skeleton of cataloging application. 
+#### body
+ - map
+ - container right-panel 
+     - row 
+         - logo, languages
+         - title
+         - subtitle
+         - search-label
+         - search-location
+         - main, about, tab-help
+         - choose serie, region selection, grid selection, series selection
