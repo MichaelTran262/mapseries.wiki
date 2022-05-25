@@ -51,7 +51,7 @@ src
 │   │   │   series.coffee
 ```
 
-### index.html
+## index.html
 Here lies the html template/skeleton of cataloging application. 
 #### body
  - map
@@ -64,3 +64,10 @@ Here lies the html template/skeleton of cataloging application.
          - search-location
          - main, about, tab-help
          - choose serie, region selection, grid selection, series selection
+
+## main.coffee
+ - imports Search, languages and layout classes
+ - loads config from config.js stored in mapseries-data repository
+ - loads search object from Search class
+ - call init method of languages and init classes
+we will only discuss the Search class, because it works with everything from config.js
