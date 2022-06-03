@@ -99,5 +99,9 @@ we will only discuss the Search class, because it works with everything from con
 
 **updateGrids**:
  - gets `grids` and `region` as params
- - 
+ - loops through `grids` and generates it's title
+ - title should always be between start of a string to ':'
+ - grid.title x visTitle
+ - line 294?
+ - then it creates trigger on change
 
